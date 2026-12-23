@@ -1,0 +1,10 @@
+name: ara3949
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Personal Insurance Guide — interactive guide to personal insurance with worked examples, common traps and frequently asked questions (ARA 3949, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3949:
+    main: src/main.cr
