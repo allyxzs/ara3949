@@ -1,0 +1,33 @@
+{
+ "n": 3949,
+ "name": "Personal Insurance Guide",
+ "function": "interactive guide to personal insurance with worked examples, common traps and frequently asked questions",
+ "palette": "#22d3ee",
+ "layout": "ledger",
+ "port": 39490,
+ "defaults": [
+  1000.0,
+  0.33,
+  12.0,
+  10.0
+ ],
+ "result": [
+  1040.33,
+  40.33,
+  120.0,
+  1039.6
+ ],
+ "inputs": [
+  "Worked example amount",
+  "Monthly rate in the example (%)",
+  "Months in the example",
+  "Monthly fee in the example"
+ ],
+ "outputs": [
+  "Example final amount (compound)",
+  "Interest part of the example",
+  "Fees over the example",
+  "Simple-interest comparison"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 16 #22d3ee82 16 90 38 90 62 L98 84 H22 L30 62 #22d3ee30 38 38 16 60 16Z\" fill=\"#22d3ee\"/><circle cx=\"60\" cy=\"98\" r=\"9\" fill=\"#22d3ee\"/></svg>"
+}
